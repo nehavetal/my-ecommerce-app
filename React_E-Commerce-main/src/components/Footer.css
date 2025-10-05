@@ -1,0 +1,151 @@
+/* Footer Heading */
+.footer h5 {
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  color: #ffc107;
+  margin-bottom: 1.2rem;
+  position: relative;
+}
+
+.footer h5::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 40px;
+  height: 3px;
+  background: linear-gradient(90deg, #ffc107, #ff0080);
+  border-radius: 2px;
+  animation: lineSlide 2.5s infinite alternate;
+}
+
+@keyframes lineSlide {
+  0% { width: 30px; }
+  100% { width: 70px; }
+}
+
+/* Footer text */
+.footer-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #e0e0e0;
+}
+
+/* Footer links */
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a,
+.footer-links .footer-link,
+.footer-links button.footer-link {
+  color: #f8f9fa;
+  text-decoration: none;
+  position: relative;
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+/* Hover + underline effect */
+.footer-links a::after,
+.footer-links button.footer-link::after {
+  content: "";
+  position: absolute;
+  left: 0; 
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: #ffc107;
+  transition: width 0.4s ease;
+}
+
+.footer-links a:hover,
+.footer-links button.footer-link:hover {
+  color: #ffc107;
+}
+
+.footer-links a:hover::after,
+.footer-links button.footer-link:hover::after {
+  width: 100%;
+}
+
+/* Social icons */
+.social-icons a {
+  font-size: 1.6rem;
+  color: #f8f9fa;
+  margin: 0 0.4rem;
+  display: inline-block;
+  transition: transform 0.4s ease, color 0.4s ease;
+}
+
+.social-icons a:hover {
+  color: #ffc107;
+  transform: scale(1.3) rotate(8deg);
+  text-shadow: 0 0 12px rgba(255, 206, 0, 0.9);
+}
+
+.social-icons a::after {
+  content: "";
+  position: absolute;
+  top: 50%; 
+  left: -120%;
+  width: 220%; 
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.6), transparent);
+  transform: translateY(-50%);
+}
+
+.social-icons a:hover::after {
+  animation: shimmer 1.5s forwards;
+}
+
+@keyframes shimmer {
+  from { left: -120%; }
+  to { left: 120%; }
+}
+
+/* Back-to-top */
+.back-to-top {
+  display: inline-block;
+  color: #f8f9fa;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 1rem;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.back-to-top:hover {
+  color: #ffc107;
+  text-decoration: none;
+  transform: translateY(-5px) scale(1.1);
+  text-shadow: 0 0 10px rgba(255, 206, 0, 0.8);
+}
+
+.back-to-top::before {
+  content: "⬆";
+  margin-right: 6px;
+  animation: bounceUp 1.5s infinite;
+  display: inline-block;
+}
+
+@keyframes bounceUp {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+/* Responsive footer */
+@media (max-width: 768px) {
+  .footer .row > div {
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+  .back-to-top {
+    display: block;
+    margin: 1rem auto 0;
+  }
+}

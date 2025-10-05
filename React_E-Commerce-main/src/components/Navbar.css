@@ -1,0 +1,116 @@
+/*.navbar {
+  background: linear-gradient(270deg, #a02fde, #ffffff, #d1afea, #d3aee8);
+  box-shadow: 0 4px 20px rgba(62, 7, 91, 0.15);
+  transition: background-color 0.3s ease;
+}
+
+
+.navbar-nav .nav-item {
+  margin: 0 1rem;
+}
+
+.nav-link {
+  color: #333;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ff0080;
+  transform: scale(1.1);
+}
+
+.buttons .btn {
+  font-weight: 600;
+  position: relative;
+  overflow: hidden;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.buttons .btn:hover {
+  background-color: #ff0080;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.nav-link i,
+.buttons .btn i {
+  font-size: 1.3rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.nav-link:hover i,
+.buttons .btn:hover i {
+  transform: scale(1.2);
+  color: #ff0080;
+}
+
+.navbar-nav .nav-item .btn-cart {
+  position: relative;
+  font-size: 1.2rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.navbar-nav .nav-item .btn-cart:hover {
+  color: #ff0080;
+  transform: scale(1.1);
+}
+
+.navbar-nav .nav-item .btn-cart .badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  font-size: 0.75rem;
+  padding: 0.3em 0.6em;
+  background: #ff0080;
+  color: #fff;
+  border-radius: 50%;
+  font-weight: 600;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 rgba(255, 0, 128, 0.6);
+  }
+  50% {
+    transform: scale(1.2);
+    box-shadow: 0 0 8px rgba(255, 0, 128, 0.8);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 rgba(255, 0, 128, 0.6);
+  }
+}
+
+@media (max-width: 991px) {
+  .navbar-nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav-link {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .navbar-toggler {
+    border-color: #ff0080;
+  }
+
+  .navbar-toggler-icon {
+    background-color: #ff0080;
+  }
+}
+
+.navbar:hover {
+  background: linear-gradient(270deg, #7e33a6, #d3aee8, #a02fde);
+}
+
+@media (max-width: 576px) {
+  .navbar-nav .nav-item {
+    margin: 0.5rem 0;
+  }
+}
